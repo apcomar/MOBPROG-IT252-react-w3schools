@@ -10,15 +10,9 @@ const ProfileContent = () => {
 
   const projects = [
     {
-      title: 'Personal Portfolio App',
+      title: 'Work in Progress',
       course: 'MOBPROG-IT252',
       techStack: 'React, SCSS, Vite',
-      isCompleted: true,
-    },
-    {
-      title: 'Inventory Tracking Database',
-      course: 'DATAMA2',
-      techStack: 'SQL, ERD, React',
       isCompleted: false,
     },
   ];
@@ -33,8 +27,13 @@ const ProfileContent = () => {
 
   return (
     <div style={appStyle}>
-      <header className="apc-banner">
-        <h1>Asia Pacific College — Student Profile</h1>
+      <header className="apc-banner" style={{ borderRadius: '8px', padding: '1.5rem' }}>
+        <h1 style={{ margin: 0, fontSize: '2rem', letterSpacing: '0.5px' }}>
+          Your Full Name
+        </h1>
+        <p style={{ margin: '0.5rem 0 0', color: '#ffffff', fontWeight: '500' }}>
+          Asia Pacific College • MOBPROG-IT252 Student Portfolio
+        </p>
       </header>
 
       <div style={{ maxWidth: '800px', margin: '1.5rem auto' }}>
