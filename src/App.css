@@ -321,3 +321,63 @@
     grid-template-columns: 1fr;
   }
 }
+/* Forced Profile Grid & Circular Avatar Frame */
+.hextech-main .profile-grid {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.hextech-main .avatar-card {
+  width: 240px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.25rem;
+  border: 1px solid #c8aa6e;
+  background: #091428;
+  box-sizing: border-box;
+}
+
+.hextech-main .avatar-ring {
+  width: 140px !important;
+  height: 140px !important;
+  min-width: 140px;
+  min-height: 140px;
+  border-radius: 9999px !important;
+  border: 3px solid #c8aa6e !important;
+  box-shadow: 0 0 14px rgba(10, 200, 185, 0.35);
+  overflow: hidden !important;
+  margin-bottom: 0.75rem;
+  position: relative;
+}
+
+.hextech-main .profile-photo {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center 20% !important;
+  display: block !important;
+}
+
+.hextech-main .bio-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid #c8aa6e;
+  background: #091428;
+  box-sizing: border-box;
+}
+
+@media (max-width: 720px) {
+  .hextech-main .profile-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hextech-main .avatar-card {
+    width: 100%;
+  }
+}
