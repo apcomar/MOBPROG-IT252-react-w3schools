@@ -15,14 +15,14 @@ const GALLERY_ITEMS = [
     title: "Arduino",
     category: "Coursework",
     image: `${import.meta.env.BASE_URL}profile2.jpg`,
-    description: "Arduino Skills",
+    description: "Arduino Coursework",
   },
   {
     id: 3,
     title: "Wallet",
     category: "Profile",
     image: `${import.meta.env.BASE_URL}profile3.jpg`,
-    description: "Financial Status",
+    description: "Profile Entry",
   },
 ];
 
