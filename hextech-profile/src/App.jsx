@@ -24,10 +24,10 @@ export default function App() {
               <div className="crest-ring">
                 <div className="minion-avatar">
                   <img
-                    src={`${import.meta.env.BASE_URL}profile.jpg`}
-                    alt="Arnie Omar Profile"
-                    className="profile-photo"
-                  />
+  alt="Arnie Omar Profile"
+  className="profile-photo"
+  src={`${import.meta.env.BASE_URL}profile.jpg`}
+/>
                 </div>
                 <span className="crest-division">IV</span>
               </div>
