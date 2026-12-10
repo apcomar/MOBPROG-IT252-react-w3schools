@@ -208,8 +208,9 @@
   object-fit: contain;
   border: 1px solid #785a28;
   margin-bottom: 0.75rem;
+}
 
-  /* Profile Layout & Avatar Frame */
+/* Profile Layout & Avatar Frame */
 .profile-grid {
   display: grid;
   grid-template-columns: 240px 1fr;
@@ -319,5 +320,4 @@
   .profile-grid {
     grid-template-columns: 1fr;
   }
-}
 }
