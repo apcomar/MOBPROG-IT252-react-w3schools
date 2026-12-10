@@ -3,7 +3,9 @@ $apc-gold: #f2a900;
 $mobile-breakpoint: 768px;
 
 // APC Banner Styling
-.apc-banner {
+.apc-banner {git add src/components/LegacyBadge.jsx
+git commit -m "Add LegacyBadge component"
+git push -u origin feature/personalprofile
   background-color: $apc-blue;
   color: $apc-gold;
   padding: 1rem;
