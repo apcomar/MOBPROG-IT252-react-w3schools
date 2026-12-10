@@ -58,7 +58,7 @@ const HomeContent = () => {
         </div>
       </div>
 
-      <h3 className="sub-section-heading">Loadout &amp; Technical Skills</h3>
+      <h3 className="sub-section-heading">Loadout</h3>
       <div className="skills-grid">
         {skillGroups.map(({ title, items }) => (
           <div key={title} className="skill-card">
