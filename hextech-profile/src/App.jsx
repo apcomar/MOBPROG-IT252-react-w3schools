@@ -24,7 +24,7 @@ export default function App() {
               <div className="crest-ring">
                 <div className="minion-avatar">
                   <img
-                    src="/profile.jpg"
+                    src={`${import.meta.env.BASE_URL}profile.jpg`}
                     alt="Arnie Omar Profile"
                     className="profile-photo"
                   />
