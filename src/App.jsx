@@ -8,8 +8,10 @@ import Resources from "./pages/Resources";
 import "./App.css";
 
 function App() {
+  const basename = import.meta.env.BASE_URL.replace(/\/$/, "");
+
   return (
-    <BrowserRouter basename={import.meta.env.BASE_URL}>
+    <BrowserRouter basename={basename}>
       <div className="hextech-app">
         <Navbar />
         <main className="hextech-main">
@@ -18,6 +20,7 @@ function App() {
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/guestbook" element={<Guestbook />} />
             <Route path="/resources" element={<Resources />} />
+            <Route path="*" element={<Home />} />
           </Routes>
         </main>
       </div>
