@@ -210,35 +210,40 @@
   margin-bottom: 0.75rem;
 }
 
-/* Profile Layout & Avatar Frame */
-.profile-grid {
+/* Profile Grid & Avatar Frame */
+.hextech-main .profile-grid {
   display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 1.5rem;
-  align-items: start;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 1rem;
+  align-items: stretch;
 }
 
-.avatar-card {
+.hextech-main .avatar-card,
+.hextech-main .bio-card {
+  border: 1px solid #c8aa6e;
+  background: #091428;
+  padding: 1rem;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.hextech-main .avatar-card {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 1.25rem;
-  border: 1px solid #1e282d;
-  background: #091428;
 }
 
-.avatar-ring {
+.hextech-main .avatar-ring {
   width: 140px;
   height: 140px;
   border-radius: 50%;
-  border: 3px solid #c8aa6e;
-  box-shadow: 0 0 14px rgba(10, 200, 185, 0.35);
+  border: 2px solid #c8aa6e;
   overflow: hidden;
   margin-bottom: 0.75rem;
 }
 
-.profile-photo {
+.hextech-main .profile-photo {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -282,12 +287,6 @@
   background: #0ac8b9;
 }
 
-.bio-card {
-  padding: 1.25rem;
-  border: 1px solid #1e282d;
-  background: #091428;
-}
-
 .bio-label {
   color: #0ac8b9;
   font-size: 0.75rem;
@@ -308,6 +307,7 @@
 }
 
 .hextech-tag {
+  display: inline-block;
   padding: 0.25rem 0.65rem;
   border: 1px solid #785a28;
   background: #0a1428;
@@ -317,67 +317,7 @@
 
 /* Mobile Responsiveness */
 @media (max-width: 720px) {
-  .profile-grid {
-    grid-template-columns: 1fr;
-  }
-}
-/* Forced Profile Grid & Circular Avatar Frame */
-.hextech-main .profile-grid {
-  display: grid;
-  grid-template-columns: 240px minmax(0, 1fr);
-  gap: 1.5rem;
-  align-items: start;
-}
-
-.hextech-main .avatar-card {
-  width: 240px;
-  max-width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 1.25rem;
-  border: 1px solid #c8aa6e;
-  background: #091428;
-  box-sizing: border-box;
-}
-
-.hextech-main .avatar-ring {
-  width: 140px !important;
-  height: 140px !important;
-  min-width: 140px;
-  min-height: 140px;
-  border-radius: 9999px !important;
-  border: 3px solid #c8aa6e !important;
-  box-shadow: 0 0 14px rgba(10, 200, 185, 0.35);
-  overflow: hidden !important;
-  margin-bottom: 0.75rem;
-  position: relative;
-}
-
-.hextech-main .profile-photo {
-  width: 100% !important;
-  height: 100% !important;
-  max-width: none !important;
-  object-fit: cover !important;
-  object-position: center 20% !important;
-  display: block !important;
-}
-
-.hextech-main .bio-card {
-  min-width: 0;
-  padding: 1.25rem;
-  border: 1px solid #c8aa6e;
-  background: #091428;
-  box-sizing: border-box;
-}
-
-@media (max-width: 720px) {
   .hextech-main .profile-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .hextech-main .avatar-card {
-    width: 100%;
   }
 }

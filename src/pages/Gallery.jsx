@@ -5,7 +5,7 @@ import PortalModal from "../components/PortalModal";
 const GALLERY_ITEMS = [
   {
     id: 1,
-    title: "Summoner Avatar",
+    title: "Summoner",
     category: "Profile",
     image: `${import.meta.env.BASE_URL}profile1.jpg`,
     description: "Main Character",
@@ -13,14 +13,14 @@ const GALLERY_ITEMS = [
   {
     id: 2,
     title: "Arduino",
-    category: "Skills",
+    category: "Coursework",
     image: `${import.meta.env.BASE_URL}profile2.jpg`,
     description: "Arduino Skills",
   },
   {
     id: 3,
     title: "Wallet",
-    category: "Financial",
+    category: "Profile",
     image: `${import.meta.env.BASE_URL}profile3.jpg`,
     description: "Financial Status",
   },
@@ -30,7 +30,7 @@ const GalleryContent = () => {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [activeItem, setActiveItem] = useState(null);
 
-  const categories = ["All", "Profile", "UI Design", "Coursework"];
+  const categories = ["All", "Profile", "Coursework"];
   const filteredItems =
     selectedCategory === "All"
       ? GALLERY_ITEMS
